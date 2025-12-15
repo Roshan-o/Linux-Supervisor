@@ -1,0 +1,11 @@
+total 248
+drwxrwxr-x  4 radheshyam radheshyam  4096 Apl 9 00:33 .
+drwxr-x--- 37 radheshyam radheshyam  4096 Apl 9 00:19 ..
+-rwxrwxr-x  1 radheshyam radheshyam 98504 Apl 9 00:16 a.out
+drwxrwxr-x  8 radheshyam radheshyam  4096 Apl 9 00:25 .git
+-rw-rw-r--  1 radheshyam radheshyam    10 Apl 9 00:00 .gitignore
+drwxrwxr-x  2 radheshyam radheshyam  4096 Apl 9 00:17 log
+-rw-r--r--  1 radheshyam radheshyam 10034 Apl 9 00:23 main.cpp
+-rw-r--r--  1 radheshyam radheshyam 10472 Apl 9 00:31 README.md
+-rwxrwxr-x  1 radheshyam radheshyam 98504 Apl 9 00:33 supervisor
+-rw-rw-r--  1 radheshyam radheshyam    30 Apl 9 00:30 tasks.conf
